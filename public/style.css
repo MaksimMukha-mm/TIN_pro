@@ -1,0 +1,25 @@
+* { box-sizing: border-box; font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; background: #0b0f1a; color: #e9eefc; }
+.layout { display: grid; grid-template-columns: 320px 1fr; gap: 12px; padding: 12px; }
+.panel { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); padding: 12px; border-radius: 10px; }
+.row { display: flex; gap: 10px; align-items: center; margin: 10px 0; flex-wrap: wrap; }
+button { padding: 10px 12px; border-radius: 8px; border: 0; cursor: pointer; }
+button:hover { opacity: 0.9; }
+canvas { background: #030510; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); width: 100%; height: calc(100vh - 24px); max-height: 800px; }
+.info { font-size: 14px; opacity: 0.9; line-height: 1.4; }
+.toggle { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.hidden { display: none; }
+
+.overlay {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.overlay h2 { margin: 0 0 8px 0; }
+.table { width: 100%; border-collapse: collapse; }
+.table td, .table th { padding: 6px; border-bottom: 1px solid rgba(255,255,255,0.12); text-align: left; font-size: 14px; }
+input[type="text"] { padding: 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(0,0,0,0.2); color: #fff; width: 100%; }
+.small { font-size: 12px; opacity: 0.85; }
